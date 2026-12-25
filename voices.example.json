@@ -1,0 +1,32 @@
+{
+  "selected": "edge-xiaoxiao",
+  "voices": [
+    {
+      "id": "edge-xiaoxiao",
+      "name": "微软晓晓（Edge）",
+      "type": "edge",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "edge-yunxi",
+      "name": "微软云希（Edge）",
+      "type": "edge",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "edge-xiaoyi",
+      "name": "微软晓伊（Edge）",
+      "type": "edge",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "my-clone",
+      "name": "我的克隆音色（需 GPT-SoVITS）",
+      "type": "clone",
+      "gpt": "GPT-SoVITS/GPT_weights/my.ckpt",
+      "sovits": "GPT-SoVITS/SoVITS_weights/my.pth",
+      "ref": "refs/ref.wav",
+      "ref_text": "参考音频里说的那句话"
+    }
+  ]
+}

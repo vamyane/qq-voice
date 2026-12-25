@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+audio/
+voices.json
+voices.json.state.json
+tts_config.json
+voices.json.state.json
+*.wav
+*.mp3

@@ -1,0 +1,11 @@
+# 主 TTS（tts_server.py 主引擎 / voice_server.py 的 edge 音色）
+edge-tts>=7.0
+
+# Windows 离线兜底（tts_server.py 的 SAPI 回退，只在 edge 失败时用；非 Windows 可不装）
+pyttsx3; sys_platform == "win32"
+
+# ASR（asr_server.py，首次会下载 SenseVoiceSmall 模型，体积较大）
+funasr
+
+# 声音克隆（voice_server.py 的 clone 音色额外需要：完整的 GPT-SoVITS 安装 + torch + soundfile，
+# 见 README「声音克隆」一节；只用 edge 音色不需要）
